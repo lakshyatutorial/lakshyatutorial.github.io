@@ -956,7 +956,7 @@ document.addEventListener('DOMContentLoaded', function(){
   if(btn) btn.addEventListener('click',openMenu);
   if(close) close.addEventListener('click',closeMenu);
   if(overlay) overlay.addEventListener('click',closeMenu);
-  const routes={dashboard:'student-dashboard.html',studyMaterials:'study-materials.html',studyTimer:'study-timer.html',attendance:'attendance.html',tests:'tests.html',progress:'progress.html',rank:'rank.html',streak:'streak.html',badges:'badges.html',notifications:'notifications.html',announcements:'announcements.html',newMaterials:'study-materials.html',profile:'profile.html',teacher:'teacher-6.html'};
+  const routes={dashboard:'student-dashboard.html',studyMaterials:'study-materials.html',studyTimer:'study-timer.html',attendance:'attendance.html',tests:'tests.html',progress:'progress.html',rank:'rank.html',streak:'streak.html',badges:'badges.html',notifications:'notifications.html',announcements:'announcements.html',newMaterials:'study-materials.html',profile:'profile.html',teacher:'teacher.html'};
   document.querySelectorAll('.lt-menu-item').forEach(item=>{
     item.addEventListener('click',()=>{
       const key=item.dataset.section; closeMenu();
