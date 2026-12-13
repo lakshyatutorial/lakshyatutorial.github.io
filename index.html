@@ -1151,10 +1151,30 @@ async function ensureStudentId(uid){
 
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
-import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
-import { getFirestore, doc, setDoc, getDoc, collection, getDocs, query, where, runTransaction } from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
 
-const firebaseConfig={apiKey:"AIzaSyBZYc90TM1p9eXE56K6V-q1EZrpF_E1aD8",authDomain:"lakshya-tutorial-8d4bf.firebaseapp.com",projectId:"lakshya-tutorial-8d4bf",storageBucket:"lakshya-tutorial-8d4bf.firebasestorage.app",messagingSenderId:"1022368652605",appId:"1:1022368652605:web:9a170b155cfc4fb07bb954"};
+import {
+  getAuth,
+  createUserWithEmailAndPassword,
+  signInWithEmailAndPassword,
+  signOut,
+  onAuthStateChanged
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
+
+import {
+  getFirestore,
+  doc,
+  setDoc,
+  getDoc
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+const firebaseConfig = {
+  apiKey: "AIzaSyD9IBF_rjh04c6Gg2esSCww8_-bpHr__Ps",
+  authDomain: "lakshya-tutorial-acf7d.firebaseapp.com",
+  projectId: "lakshya-tutorial-acf7d",
+  storageBucket: "lakshya-tutorial-acf7d.firebasestorage.app",
+  messagingSenderId: "771648875807",
+  appId: "1:771648875807:web:a5cf9ff4ab06732c9b142a",
+  measurementId: "G-K50RE2TYCV"
+};
 const app=initializeApp(firebaseConfig), auth=getAuth(app), db=getFirestore(app);
     
 const modal=document.getElementById('accountModal'), topBtn=document.getElementById('topLoginBtn');
