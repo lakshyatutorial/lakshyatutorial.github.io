@@ -1259,8 +1259,7 @@ if(topBtn){
     }
   });
   onAuthStateChanged(auth,user=>{topBtn.textContent=user?'Logout':'Login';});
-}
-
+    }
 document.getElementById('registerBtn').addEventListener('click',async()=>{
   const name=document.getElementById('registerName').value.trim();
   const dob=document.getElementById('registerDOB').value;
